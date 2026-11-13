@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Ukážkový formulár prihlášky na denný detský tábor Túlavý autobus Turzovka.">
+  <title>Prihláška — Túlavý autobus Turzovka</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Túlavý autobus Turzovka – domov">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M8 13a5 5 0 0 1 5-5h22a5 5 0 0 1 5 5v20H8V13Z" fill="currentColor"/>
+            <path d="M12 14h12v10H12zm15 0h9v10h-9z" fill="#fffaf2"/>
+            <path d="M8 27h32v6H8z" fill="#f3a64a"/>
+            <circle cx="16" cy="35" r="4" fill="#26353b"/>
+            <circle cx="33" cy="35" r="4" fill="#26353b"/>
+            <circle cx="16" cy="35" r="1.5" fill="#fffaf2"/>
+            <circle cx="33" cy="35" r="1.5" fill="#fffaf2"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">Túlavý autobus</span>
+          <span class="brand-place">Turzovka</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Hlavná navigácia">
+        <a class="nav-link" href="o-nas.html">O nás</a>
+        <a class="nav-link" href="program.html">Program</a>
+        <a class="nav-link" href="faq.html">FAQ</a>
+        <a class="button button-small" href="prihlaska.html" aria-current="page">Prihlásiť dieťa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="obsah">
+    <section class="registration-page section-wrap" aria-labelledby="registration-title">
+      <div class="registration-heading">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Miesto na palube čaká</p>
+        <h1 id="registration-title">Prihláška na denný detský tábor<br><span>Túlavý autobus Turzovka</span></h1>
+        <p>Vyplňte údaje o dieťati a kontakt na rodiča. Polia označené hviezdičkou sú povinné.</p>
+      </div>
+
+      <div class="registration-layout">
+        <aside class="registration-aside">
+          <div class="registration-aside-icon" aria-hidden="true">✦</div>
+          <h2>Pred vyplnením</h2>
+          <p>Prečítajte si <a href="program.html">program tábora</a> a pripravte si kontaktné údaje.</p>
+          <p>Ak má dieťa alergie alebo stravovacie či zdravotné obmedzenia, uveďte ich v príslušnom poli.</p>
+          <div class="demo-notice">
+            <strong>Ukážkový formulár</strong>
+            <span>Údaje sa neodosielajú ani neukladajú. Zobrazené číslo bude iba ukážkové.</span>
+          </div>
+        </aside>
+
+        <div class="registration-card">
+          <form id="registration-form" autocomplete="off">
+            <fieldset class="form-fieldset">
+              <legend>O dieťati</legend>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="child-first-name">Meno dieťaťa <span aria-hidden="true">*</span></label>
+                  <input id="child-first-name" name="child-first-name" type="text" required>
+                </div>
+                <div class="form-field">
+                  <label for="child-last-name">Priezvisko dieťaťa <span aria-hidden="true">*</span></label>
+                  <input id="child-last-name" name="child-last-name" type="text" required>
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="child-birth-date">Dátum narodenia <span aria-hidden="true">*</span></label>
+                  <input id="child-birth-date" name="child-birth-date" type="date" required>
+                </div>
+                <div class="form-field form-field-full">
+                  <label for="child-health">Alergie a zdravotné alebo stravovacie obmedzenia</label>
+                  <textarea id="child-health" name="child-health" rows="4" aria-describedby="health-help"></textarea>
+                  <small id="health-help">Ak sa dieťa stravuje špeciálne alebo má alergiu, uveďte podrobnosti.</small>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-fieldset parent-fieldset">
+              <legend>Kontakt na rodiča</legend>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="parent-phone">Telefónne číslo <span aria-hidden="true">*</span></label>
+                  <input id="parent-phone" name="parent-phone" type="tel" required>
+                </div>
+                <div class="form-field">
+                  <label for="parent-email">E-mail <span aria-hidden="true">*</span></label>
+                  <input id="parent-email" name="parent-email" type="email" required>
+                </div>
+              </div>
+            </fieldset>
+
+            <p class="form-required-note"><span aria-hidden="true">*</span> Povinné údaje</p>
+            <button class="button form-submit" type="button" id="preview-submit">Odoslať prihlášku <span aria-hidden="true">→</span></button>
+          </form>
+
+          <section class="registration-success" id="registration-success" aria-labelledby="success-title" aria-live="polite" tabindex="-1" hidden>
+            <span class="success-burst" aria-hidden="true">✦</span>
+            <p class="eyebrow">Ukážkové potvrdenie</p>
+            <h2 id="success-title">Ďakujeme za vyplnenie!</h2>
+            <p>Ukážkové referenčné číslo prihlášky:</p>
+            <p class="reference-number" id="reference-number"></p>
+            <p class="success-disclaimer">Toto je iba ukážka. Prihláška nebola odoslaná ani zaevidovaná a zadané údaje sa neukladajú.</p>
+            <button class="text-link success-repeat" type="button" id="preview-again">Vyplniť ďalšiu ukážku</button>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="index.html" aria-label="Túlavý autobus Turzovka – domov">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M8 13a5 5 0 0 1 5-5h22a5 5 0 0 1 5 5v20H8V13Z" fill="currentColor"/>
+            <path d="M12 14h12v10H12zm15 0h9v10h-9z" fill="#fffaf2"/>
+            <path d="M8 27h32v6H8z" fill="#f3a64a"/>
+            <circle cx="16" cy="35" r="4" fill="#26353b"/>
+            <circle cx="33" cy="35" r="4" fill="#26353b"/>
+            <circle cx="16" cy="35" r="1.5" fill="#fffaf2"/>
+            <circle cx="33" cy="35" r="1.5" fill="#fffaf2"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">Túlavý autobus</span>
+          <span class="brand-place">Turzovka</span>
+        </span>
+      </a>
+      <div class="footer-contact">
+        <h2>Ozvite sa nám</h2>
+        <a href="tel:+421918663173">0918 663 173</a>
+        <a href="mailto:tulavyautobus@turzovka.sk">tulavyautobus@turzovka.sk</a>
+        <p>R. Jašíka 179, 023 54 Turzovka</p>
+      </div>
+      <p class="footer-note">Leto je krajšie, keď ho strávime spolu. <span aria-hidden="true">☀</span></p>
+    </div>
+  </footer>
+
+  <script>
+    const registrationForm = document.querySelector("#registration-form");
+    const previewSubmit = document.querySelector("#preview-submit");
+    const previewAgain = document.querySelector("#preview-again");
+    const registrationSuccess = document.querySelector("#registration-success");
+    const referenceNumber = document.querySelector("#reference-number");
+
+    previewSubmit.addEventListener("click", () => {
+      if (!registrationForm.reportValidity()) {
+        return;
+      }
+
+      const suffix = Math.random().toString(36).slice(2, 8).padEnd(6, "0").toUpperCase();
+      referenceNumber.textContent = `TA-DEMO-${new Date().getFullYear()}-${suffix}`;
+      registrationForm.reset();
+      registrationForm.hidden = true;
+      registrationSuccess.hidden = false;
+      registrationSuccess.focus();
+    });
+
+    previewAgain.addEventListener("click", () => {
+      registrationSuccess.hidden = true;
+      registrationForm.hidden = false;
+      document.querySelector("#child-first-name").focus();
+    });
+  </script>
+</body>
+</html>
