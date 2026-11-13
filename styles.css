@@ -470,6 +470,16 @@ a {
   color: var(--muted);
 }
 
+.registration-heading > .registration-date {
+  margin-top: 0.8rem;
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.registration-date strong {
+  color: var(--teal);
+}
+
 .registration-layout {
   display: grid;
   grid-template-columns: minmax(230px, 0.7fr) minmax(0, 1.3fr);
@@ -690,6 +700,10 @@ a {
   margin: 0.8rem auto 1rem;
   color: #7a5a35;
   font-size: 0.82rem;
+}
+
+.registration-success .success-disclaimer strong {
+  color: var(--ink);
 }
 
 .success-repeat {

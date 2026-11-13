@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffaf2">
-  <meta name="description" content="Ukážkový formulár prihlášky na denný detský tábor Túlavý autobus Turzovka.">
+  <meta name="description" content="Prihláška na turnus denného detského tábora Túlavý autobus Turzovka od 5. do 9. júla 2027.">
   <title>Prihláška — Túlavý autobus Turzovka</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -45,6 +45,7 @@
       <div class="registration-heading">
         <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Miesto na palube čaká</p>
         <h1 id="registration-title">Prihláška na denný detský tábor<br><span>Túlavý autobus Turzovka</span></h1>
+        <p class="registration-date">Turnus: <strong>5. – 9. júla 2027</strong></p>
         <p>Vyplňte údaje o dieťati a kontakt na rodiča. Polia označené hviezdičkou sú povinné.</p>
       </div>
 
@@ -54,10 +55,6 @@
           <h2>Pred vyplnením</h2>
           <p>Prečítajte si <a href="program.html">program tábora</a> a pripravte si kontaktné údaje.</p>
           <p>Ak má dieťa alergie alebo stravovacie či zdravotné obmedzenia, uveďte ich v príslušnom poli.</p>
-          <div class="demo-notice">
-            <strong>Ukážkový formulár</strong>
-            <span>Údaje sa neodosielajú ani neukladajú. Zobrazené číslo bude iba ukážkové.</span>
-          </div>
         </aside>
 
         <div class="registration-card">
@@ -105,12 +102,12 @@
 
           <section class="registration-success" id="registration-success" aria-labelledby="success-title" aria-live="polite" tabindex="-1" hidden>
             <span class="success-burst" aria-hidden="true">✦</span>
-            <p class="eyebrow">Ukážkové potvrdenie</p>
-            <h2 id="success-title">Ďakujeme za vyplnenie!</h2>
-            <p>Ukážkové referenčné číslo prihlášky:</p>
+            <p class="eyebrow">Túlavý autobus · turnus 2027</p>
+            <h2 id="success-title">Ďakujeme za prihlášku!</h2>
+            <p>Číslo prihlášky:</p>
             <p class="reference-number" id="reference-number"></p>
-            <p class="success-disclaimer">Toto je iba ukážka. Prihláška nebola odoslaná ani zaevidovaná a zadané údaje sa neukladajú.</p>
-            <button class="text-link success-repeat" type="button" id="preview-again">Vyplniť ďalšiu ukážku</button>
+            <p class="success-disclaimer">Turnus: <strong>5. – 9. júla 2027</strong></p>
+            <button class="text-link success-repeat" type="button" id="preview-again">Vyplniť ďalšiu prihlášku</button>
           </section>
         </div>
       </div>
@@ -159,7 +156,7 @@
       }
 
       const suffix = Math.random().toString(36).slice(2, 8).padEnd(6, "0").toUpperCase();
-      referenceNumber.textContent = `TA-DEMO-${new Date().getFullYear()}-${suffix}`;
+      referenceNumber.textContent = `TA-2027-${suffix}`;
       registrationForm.reset();
       registrationForm.hidden = true;
       registrationSuccess.hidden = false;
