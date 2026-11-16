@@ -61,6 +61,22 @@ a {
   background: rgba(255, 250, 242, 0.94);
 }
 
+.student-project-banner {
+  padding: 0.65rem 1rem;
+  background: #26353b;
+  color: #fff;
+  text-align: center;
+  font-size: 0.86rem;
+}
+
+.student-project-banner p {
+  margin: 0;
+}
+
+.student-project-banner strong {
+  color: var(--yellow);
+}
+
 .header-inner,
 .section-wrap,
 .footer-inner {
