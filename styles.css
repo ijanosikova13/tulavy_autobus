@@ -1335,6 +1335,7 @@ a {
   border: 5px solid rgba(255, 255, 255, 0.85);
   border-radius: 50%;
   color: var(--ink);
+  object-fit: cover;
   box-shadow: 0 0 0 1px rgba(38, 53, 59, 0.1);
 }
 
