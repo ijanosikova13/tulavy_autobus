@@ -1557,6 +1557,12 @@ a {
   background: var(--white);
   box-shadow: 0 15px 40px rgba(38, 53, 59, 0.08);
   transform: rotate(1deg);
+  transition: transform 180ms ease;
+}
+
+.week-card:hover,
+.week-card:focus-within {
+  transform: rotate(0deg);
 }
 
 .week-row {
@@ -1566,6 +1572,18 @@ a {
   gap: 0.8rem;
   padding: 0.85rem 0.25rem;
   border-bottom: 1px solid #edf0ec;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 160ms ease;
+}
+
+.week-row:hover {
+  background-color: var(--paper);
+}
+
+.week-row:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: -2px;
 }
 
 .week-row:last-of-type {
@@ -2134,6 +2152,11 @@ a {
 
   .week-card {
     padding: 0.9rem;
+    transform: none;
+  }
+
+  .week-card:hover,
+  .week-card:focus-within {
     transform: none;
   }
 
