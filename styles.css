@@ -967,6 +967,17 @@ a {
   border-radius: 20px;
   background: var(--white);
   box-shadow: 0 6px 24px rgba(38, 53, 59, 0.045);
+  transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.day-card.is-active {
+  border-color: #d8b640;
+  background: #fff8df;
+  box-shadow: 0 8px 28px rgba(128, 98, 27, 0.16);
+}
+
+.day-card.is-active .day-card-header {
+  background: #fff2c9;
 }
 
 .day-card-header {
@@ -1115,21 +1126,6 @@ a {
 
 .packing-box-water .packing-list li::before {
   background: #238aa1;
-}
-
-.packing-box-pending {
-  background: #fff2c9;
-}
-
-.packing-box-pending h3 span {
-  color: #8b6a1e;
-}
-
-.packing-box-pending p {
-  margin: 0;
-  color: #625638;
-  font-size: 0.83rem;
-  line-height: 1.55;
 }
 
 .program-reminder {
