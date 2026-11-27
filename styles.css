@@ -662,6 +662,55 @@ a {
   outline-offset: 4px;
 }
 
+.admin-login {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #edf0ec;
+}
+
+.admin-login h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 850;
+}
+
+.admin-login > p {
+  margin: 0.35rem 0 1rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.admin-login-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.admin-login-submit {
+  width: 100%;
+  margin-top: 1rem;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.admin-login-status {
+  min-height: 1.2em;
+  margin: 0.7rem 0 0;
+  color: #625638;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.payment-notice {
+  max-width: 480px;
+  margin: 0.8rem auto 1.1rem !important;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  background: #fff7eb;
+  color: #625638 !important;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
 .registration-success {
   padding: 1rem 0;
   text-align: center;

@@ -114,10 +114,30 @@
             <button class="button form-submit" type="button" id="preview-submit">Odoslať prihlášku <span aria-hidden="true">→</span></button>
           </form>
 
+          <section class="admin-login" aria-labelledby="admin-login-title">
+            <h2 id="admin-login-title">Prihlásenie pre administrátora</h2>
+            <p>Ukážkový vstup určený na budúcu správu prihlášok a databázu.</p>
+            <form id="admin-login-form" autocomplete="off">
+              <div class="form-grid admin-login-grid">
+                <div class="form-field">
+                  <label for="admin-email">E-mail <span aria-hidden="true">*</span></label>
+                  <input id="admin-email" name="admin-email" type="email" required>
+                </div>
+                <div class="form-field">
+                  <label for="admin-password">Heslo <span aria-hidden="true">*</span></label>
+                  <input id="admin-password" name="admin-password" type="password" required>
+                </div>
+              </div>
+              <button class="button admin-login-submit" type="submit">Prihlásiť sa <span aria-hidden="true">→</span></button>
+              <p class="admin-login-status" id="admin-login-status" aria-live="polite"></p>
+            </form>
+          </section>
+
           <section class="registration-success" id="registration-success" aria-labelledby="success-title" aria-live="polite" tabindex="-1" hidden>
             <span class="success-burst" aria-hidden="true">✦</span>
             <p class="eyebrow">Túlavý autobus · turnus 2027</p>
             <h2 id="success-title">Ukážková prihláška bola vyplnená.</h2>
+            <p class="payment-notice">Na zadaný e-mail vám budú zaslané platobné podmienky.</p>
             <p>Ukážkové číslo prihlášky:</p>
             <p class="reference-number" id="reference-number"></p>
             <p class="success-disclaimer">Nejde o skutočnú registráciu; údaje neboli odoslané.</p>
@@ -168,6 +188,8 @@
     const previewAgain = document.querySelector("#preview-again");
     const registrationSuccess = document.querySelector("#registration-success");
     const referenceNumber = document.querySelector("#reference-number");
+    const adminLoginForm = document.querySelector("#admin-login-form");
+    const adminLoginStatus = document.querySelector("#admin-login-status");
 
     previewSubmit.addEventListener("click", () => {
       if (!registrationForm.reportValidity()) {
@@ -186,6 +208,14 @@
       registrationSuccess.hidden = true;
       registrationForm.hidden = false;
       document.querySelector("#child-first-name").focus();
+    });
+
+    adminLoginForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!adminLoginForm.reportValidity()) {
+        return;
+      }
+      adminLoginStatus.textContent = "Ukážkové prihlásenie – databázový vstup zatiaľ nie je pripojený.";
     });
   </script>
 </body>
